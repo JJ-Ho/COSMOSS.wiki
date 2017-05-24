@@ -1,7 +1,7 @@
 COSMOSS is Coupled OScillator MOdel Spectrum Simulator  
 
 There are three major GUIs of COSMOSS:
-1. [Main GUI](Main_GUI): Spectrum simulation (COSMOSS.m)
+1. [Main GUI](Main GUI): Spectrum simulation (COSMOSS.m)
 2. Model_GUI: Molecule construction (Model_XXX.m)
 3. Modes_GUI: Mode Visualization (Plot_Mode.m)
 
