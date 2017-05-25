@@ -28,6 +28,6 @@ There are 7 panels in the main GUI:
 6. Figure setting panel
 7. Spectral anaylsis tools panel
 
-[//]: Links
-[//]: Note: <wiki_root> =  https://gitlab.com/
+[//]: (Links)
+[//]: (Note "wiki_root" =  https://gitlab.com/)
 [Main_GUI]: ../img/COSMOSS_Main_GUI_v174.png
