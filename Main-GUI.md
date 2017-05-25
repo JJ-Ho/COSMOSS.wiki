@@ -29,4 +29,4 @@ There are 7 panels in the main GUI:
 7. Spectral anaylsis tools panel
 
 [//]: Links 
-[Main_GUI]: https://gitlab.com/jjho/COSMOSS/wikis/Figures/COSMOSS_Main_GUI_v1.7.4.png 
+[Main_GUI]: https://gitlab.com/jjho/COSMOSS/wikis/img/COSMOSS_Main_GUI_v1.7.4.png 
