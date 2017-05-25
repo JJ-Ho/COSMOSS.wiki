@@ -12,11 +12,11 @@ There are 6 buttons at the bottom row:
 Once the molecule is constructed the title of the main GUI will change accordingly (i.e. COSMOS: Model_XXX). 
 
 
-<figure>
-  <img src="/uploads/50890a25fcc2a9cbb6591dd8a922faab/COSMOSS_Main_GUI_v1.7.4.png" alt="Main_GUI" height="420" width="420">
-  <br>
-  <figcaption>Fig1. - Main GUI.</figcaption>
-</figure>
+![Main GUI][Main_GUI]
+
+
+
+
 
 <br>
 There are 7 panels in the main GUI:
@@ -27,3 +27,6 @@ There are 7 panels in the main GUI:
 5. Ensemble average panel
 6. Figure setting panel
 7. Spectral anaylsis tools panel
+
+[//]: Links 
+[Main_GUI]: https://gitlab.com/jjho/COSMOSS/wikis/Figures/COSMOSS_Main_GUI_v1.7.4.png 
