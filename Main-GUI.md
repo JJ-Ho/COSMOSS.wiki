@@ -1,4 +1,4 @@
-Main GUI taking care of all the spectrum simulation with constructed molecule. One can select structure construction model and bring up the [Model GUI](Structure Model) by clicking "Select Structure Model" button on the top left cornor.
+Main GUI taking care of all the spectrum simulation with constructed molecule. One can select structure construction model and bring up the [Model GUI](Structure-Model) by clicking "Select Structure Model" button on the top left cornor.
 
 There are 6 buttons at the bottom row:
 1.  FTIR: simulate  FTIR (PlotFTIR.m)
@@ -10,13 +10,7 @@ There are 6 buttons at the bottom row:
 
 
 Once the molecule is constructed the title of the main GUI will change accordingly (i.e. COSMOS: Model_XXX). 
-
-
 ![Main GUI][Main_GUI]
-
-
-
-
 
 <br>
 There are 7 panels in the main GUI:
@@ -30,5 +24,3 @@ There are 7 panels in the main GUI:
 
 [//]: (Links)
 [Main_GUI]: ./img/COSMOSS_Main_GUI_v174.png
-
-[//]: (Note "wiki_root" =  https://gitlab.com/)
