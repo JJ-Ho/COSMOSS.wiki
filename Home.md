@@ -1,4 +1,4 @@
-# What is COSMOSS
+## What is COSMOSS
 
 COSMOSS is Coupled OScillator MOdel Spectrum Simulator  
 
@@ -17,7 +17,7 @@ There are three major GUIs of COSMOSS:
 3. Modes_GUI: Mode Visualization (Plot_Mode.m)
 
 
-# Working flow 
+## Working flow 
 
 * Run COSMOSS.m
 * Constructing a model structure
