@@ -8,11 +8,13 @@ There are 6 buttons at the bottom row:
 5. AR SFG: update simualted SFG spectrum using orientation from a exernal sensor (Still in beta version) 
 6. Export Handle: export simulation data to work space.
 
-
 Once the molecule is constructed the title of the main GUI will change accordingly (i.e. COSMOS: Model_XXX). 
 
-<img src="./img/COSMOSS_Main_GUI_v174.png" alt="Main_GUI" width="400" height="500" align="right">
 
+
+***
+
+<img src="./img/COSMOSS_Main_GUI_v174.png" alt="Main_GUI" width="400" height="500" align="right">
 
 There are 7 panels in the main GUI:
 1. [Structure model selection panel](Structure-Model)
