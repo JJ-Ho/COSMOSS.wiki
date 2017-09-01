@@ -10,12 +10,13 @@ There are 6 buttons at the bottom row:
 
 
 Once the molecule is constructed the title of the main GUI will change accordingly (i.e. COSMOS: Model_XXX). 
+
 ![Main GUI][Main_GUI]
 
-<br>
+
 There are 7 panels in the main GUI:
-1. [Structure model selection panel](Structure Model)
-2. [Hamiltonian & Feynmann pathways panel](Molecule Response)
+1. [Structure model selection panel](Structure-Model)
+2. [Hamiltonian & Feynmann pathways panel](Molecule-Response)
 3. Sample symmetry panel
 4. Experimental parameters panel
 5. Ensemble average panel
