@@ -1,4 +1,4 @@
-<img src="./img/COSMOSS_Logo.png" alt="Logo" width="200" height="200" align="right">
+<img src="./img/COSMOSS_Logo.png" alt="Logo" width="150" height="150" align="right">
 
 COSMOSS is Coupled OScillator MOdel Spectrum Simulator  
 
