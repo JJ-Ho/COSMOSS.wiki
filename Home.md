@@ -1,6 +1,6 @@
 ## What is COSMOSS
 
-COSMOSS is Coupled OScillator MOdel Spectrum Simulator  
+COSMOSS is a Coupled OScillator MOdel Spectrum Simulator  
 
 <img src="./img/COSMOSS_Logo.png" alt="Logo" width="150" height="150" align="right">
 
