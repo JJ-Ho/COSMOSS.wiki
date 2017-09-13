@@ -1,7 +1,4 @@
-## What is COSMOSS
-
-COSMOSS is a Coupled OScillator MOdel Spectrum Simulator  
-
+## Coupled OScillator MOdel Spectrum Simulator (COSMOSS)
 <img src="./img/COSMOSS_Logo.png" alt="Logo" width="150" height="150" align="right">
 
 COSMOSS is a Matlab based spectral simulation package. The simulation focuses on vibrational excitations, where each of the locally excited modes is treated as a harmonic oscillator (ωi) that coupled (βij) to each other. In order to simulate 2D spectra, we add the anharmonic shift (Δ) in the Hamiltonian (H). 
