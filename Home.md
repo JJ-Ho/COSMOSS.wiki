@@ -5,6 +5,17 @@ COSMOSS is a Matlab based spectral simulation package. The simulation focuses on
 
 <img src="./img/Hamiltonian.jpg" alt="Logo" width="400" height="50" align="center">
 
+##Installation
+
+The easiest way to install COSMOSS is to download from the Matlab File Exchange:
+
+https://www.mathworks.com/matlabcentral/fileexchange/64433-cosmoss
+
+The package integrates with the Matlab App Installation process. Once installed, you can directly access COSMOSS from your App banner of Matlab.
+
+The package currently wraps up v1.7.3 so it may be outdated. If you want to use the newest version, please clone or download it from GitHub and place the whole folder in your Matlab path. Executing the "COSMOSS.m" file will bring up the main GUI. You might also need to download the GUI Layout Toolbox (See note below) for proper GUI display.
+
+Note: The GUI is built upon the "GUI Layout Toolbox", written by David Sampson. Further information about GUI Layout Toolbox can be found in [here](https://www.mathworks.com/matlabcentral/fileexchange/47982-gui-layout-toolbox)
 
 
 ## GUIs
