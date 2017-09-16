@@ -5,7 +5,7 @@ COSMOSS is a Matlab based spectral simulation package. The simulation focuses on
 
 <img src="./img/Hamiltonian.jpg" alt="Logo" width="400" height="50" align="center">
 
-##Installation
+## Installation
 
 The easiest way to install COSMOSS is to download from the Matlab File Exchange:
 
