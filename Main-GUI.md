@@ -1,4 +1,4 @@
-The main GUI taking care of all the spectrum simulation with constructed molecule. One can select structure construction model and bring up the [Model GUI](Structure-Model) by clicking "Select Structure Model" button on the top left cornor.
+The main GUI of COSMOSS provides the controls for all spectrum simulations for a given molecule or system. One can select structure construction model and bring up the [Model GUI](Structure-Model) by clicking "Select Structure Model" button on the top left cornor.
 
 There are 6 buttons at the bottom row:
 1.  FTIR: simulate  FTIR (PlotFTIR.m)
